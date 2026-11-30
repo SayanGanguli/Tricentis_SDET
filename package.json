@@ -1,0 +1,22 @@
+{
+  "name": "tricentis_sdet",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SayanGanguli/Tricentis_SDET.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SayanGanguli/Tricentis_SDET/issues"
+  },
+  "homepage": "https://github.com/SayanGanguli/Tricentis_SDET#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
