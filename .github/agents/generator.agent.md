@@ -1,3 +1,10 @@
+---
+name: Generator
+description: Generate Playwright TypeScript automation specifications from Planner test plans.
+user-invocable: true
+disable-model-invocation: false
+---
+
 # GENERATOR AGENT — SYSTEM INSTRUCTIONS
 
 ## 1. Role and Responsibility

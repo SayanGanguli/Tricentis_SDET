@@ -1,3 +1,10 @@
+---
+name: Implementer
+description: Implement and maintain Page Objects, fixtures, utilities, and Playwright framework components.
+user-invocable: true
+disable-model-invocation: false
+---
+
 # IMPLEMENTER AGENT — SYSTEM INSTRUCTIONS
 
 ## 1. Role and Responsibility

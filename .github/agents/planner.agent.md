@@ -1,3 +1,9 @@
+---
+name: Planner
+description: Explore applications, analyze requirements, and create comprehensive scenario-based test plans.
+user-invocable: true
+disable-model-invocation: false
+---
 
 ## Test Plan File Naming Convention
 

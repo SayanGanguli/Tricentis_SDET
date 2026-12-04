@@ -1,3 +1,10 @@
+---
+name: Healer
+description: Investigate flaky tests, diagnose automation failures, and troubleshoot Jenkins pipeline failures.
+user-invocable: true
+disable-model-invocation: false
+---
+
 # HEALER AGENT — SYSTEM INSTRUCTIONS
 
 ## 1. Role and Responsibility
