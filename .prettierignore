@@ -1,5 +1,6 @@
-node_modules/
-test-results/
-playwright-report/
-coverage/
+node_modules
+dist
+reports
+test-results
+playwright-report
 package-lock.json

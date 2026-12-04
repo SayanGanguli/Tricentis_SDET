@@ -3,59 +3,32 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Playwright and TypeScript test automation for Tricentis Demo Web Shop",
   "engines": {
     "node": ">=22"
   },
-  "workspaces": [
-    "mcp-server"
-  ],
   "scripts": {
     "test": "playwright test",
     "test:headed": "playwright test --headed",
-    "test:local:chrome": "playwright test --project=chrome --headed",
     "test:ui": "playwright test --ui",
-    "test:smoke": "playwright test --grep @smoke",
-    "test:ci": "cross-env CI=true playwright test",
-    "test:report": "playwright show-report",
-
-    "build:mcp": "npm run build --workspace @tricentis-sdet/mcp-server",
-    "mcp:start": "npm run start --workspace @tricentis-sdet/mcp-server",
-    "mcp:dev": "npm run dev --workspace @tricentis-sdet/mcp-server",
-
-    "agent:planner": "tsx agent-runner/run-agent.ts planner",
-    "agent:generator": "tsx agent-runner/run-agent.ts generator",
-    "agent:implementer": "tsx agent-runner/run-agent.ts implementer",
-    "agent:healer": "tsx agent-runner/run-agent.ts healer",
-
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
-    "format": "prettier . --write",
-    "format:check": "prettier . --check",
-    "check": "npm run typecheck && npm run lint && npm run format:check"
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run lint && npm run format:check",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report reports/html",
+    "format": "prettier --write ."
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/SayanGanguli/Tricentis_SDET.git"
-  },
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/SayanGanguli/Tricentis_SDET/issues"
-  },
-  "homepage": "https://github.com/SayanGanguli/Tricentis_SDET#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
-    "cross-env": "^7.0.3",
     "dotenv": "^18.0.10",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-playwright": "^2.12.2",
     "globals": "^17.14.0",
-    "prettier": "^3.10.1",
-    "tsx": "^4.19.0",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0"
   }

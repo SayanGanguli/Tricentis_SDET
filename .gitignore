@@ -1,36 +1,18 @@
-# Dependencies
 node_modules/
-
-# Environment files
+dist/
 .env
 .env.*
 !.env.example
-!.env.qa
-!.env.stage
 
-# Logs
-logs/
-*.log
+reports/*
+!reports/.gitkeep
 
-# TypeScript and test caches
-*.tsbuildinfo
-.eslintcache
-.prettiercache
+test-results/*
+!test-results/.gitkeep
 
-# Build and coverage output
-dist/
-coverage/
-build/
-
-# Playwright output
-test-results/
 playwright-report/
-blob-report/
-.auth/
-reports/
-agent-output/
+logs/*
+!logs/.gitkeep
 
-# Local/editor files
-.vscode/
-.idea/
+coverage/
 .DS_Store
